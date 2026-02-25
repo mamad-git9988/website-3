@@ -6,7 +6,7 @@
 
     body {
         font-family: 'Vazirmatn', sans-serif;
-        background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+        background-image: url(./image.png);
         min-height: 100vh;
         color: #fff;
         overflow-x: hidden;
@@ -85,12 +85,12 @@
         .header h1 {
             font-size: 3rem;
             font-weight: 900;
-            background: linear-gradient(45deg, #00f260, #0575e6);
+            background: linear-gradient(45deg, white);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
             margin-bottom: 10px;
-            text-shadow: 0 0 30px rgba(0, 242, 96, 0.3);
+            text-shadow: 0 0 30px rgb(255, 255, 255);
         }
 
         .header p {
@@ -126,7 +126,7 @@
         .menu-card:nth-child(3) { animation-delay: 0.3s; }
 
         .menu-card::before {
-            content: '🙌';
+            content: '🚗';
             position: absolute;
             top: 0;
             left: -100%;
@@ -193,6 +193,7 @@
             top: -20px;
             right: -20px;
             opacity: 0.1;
+            
         }
 
         @keyframes slideIn {
@@ -257,7 +258,7 @@
         }
 
         .highlight {
-            color: #00f260;
+            color: rgb(64, 182, 46);
             font-weight: 700;
         }
 
@@ -392,7 +393,7 @@
         .aparat { --brand-color: #ed145b; }
         .youtube { --brand-color: #ff0000; }
         .rubika { --brand-color: #dedde3; }
-        .telegram { --brand-color: #0088cc; }
+        .telegram { --brand-color: brown; }
 
 
         /* Animations */
